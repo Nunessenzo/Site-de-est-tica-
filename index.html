@@ -1,0 +1,320 @@
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior:smooth;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+    
+    
+    
+    body {
+      background-color: #F1F9FF;
+      color: #333;
+    }
+    
+    header {
+      text-align: center;
+      background-color: #FFFEFE; 
+      border-radius: 17px 17px;
+      padding: 20px 0;
+    }
+    
+    header ul li a{
+      list-style: none;
+      text-decoration: none;
+      color: #7AC8FF;
+      line-height: 1.7rem;
+      cursor:pointer;
+    }
+    
+     header ul li a:hover {
+      color: #004680;
+      transition: all 0.3s ease;
+    }
+    
+     #Início {
+      background-color: #EDEDED;
+      padding: 40px 12px;
+      margin: 42px 27px 40px;
+      border-radius:20px;
+      transition: all 0.4s ease;
+    }
+    
+      #Início:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+    
+      .hero-card {
+      text-align: center;
+      align-items: center;
+      }
+    
+      .hero-card h2 {
+      padding: 0.7rem 1.1rem 1.4rem;
+    }
+    
+      .btns {
+      padding-top: 2rem;
+      }
+      
+      .btn-inicio {
+        background-color: #489EDC;
+        border-radius: 12px;
+        padding: 11px 14px;
+        color: #D9EEFF;
+        text-decoration: none;
+      }
+      
+      .btn-inicio:hover {
+        background-color: #004680;
+        color: #D9EEFF;
+        transition: all 0.4s ease;
+      }
+      
+      .btn-servicos {
+        border-radius: 12px;
+        padding: 11px 14px;
+        color: #489EDC;
+        text-decoration: none;
+      }
+      
+      .btn-servicos:hover {
+        color:#004680;
+        transition: all 0.4s ease;
+      }
+      
+      .list {
+        text-align: center;
+        padding: 2rem 0;
+      }
+      
+      .card {
+        text-align: center;
+        padding: 4rem 0;
+      }
+      
+      #Sobre {
+        background-color: #ededed;
+        margin: 7px 27px 40px;
+        border-radius:20px;
+        transition: all 0.4s ease;
+
+      }
+      
+      #Sobre:hover {
+       transform: translateY(-8px);
+       box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+      }
+      
+      .card p {
+        padding: 1.1rem  2.7rem;
+      }
+      
+      .title-services {
+        margin-left: 20px;
+        padding-top: 2rem;
+        padding-bottom: 1.2px;
+      }
+      
+      .services .item {
+        background-color: #ededed;
+        border-radius:10px;
+        padding: 14px;
+        transition: all 0.4s ease;
+      }
+      
+      .services .item:hover {
+       transform: translateY(-8px);
+       box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+      }
+      .services .item h4 {
+        margin: (0 0 6px);
+      }
+      
+      .services .item p {
+        margin: 0;
+        color: #7b8aa3;
+        font-size: 0.95rem;
+      }
+      
+      .services {
+        display: grid;
+        gap: 22px;
+        margin:0 17px;
+      }
+      
+      .contact {
+        text-align:center ;
+        padding: 2.4rem 1.9rem;
+      }
+      
+      .contact h2 {
+        padding-bottom: 1rem;
+      }
+      
+      .contact p {
+        padding-bottom: 1rem;
+      }
+      
+      .btn-contact{
+        background-color: #489edc;
+        border-radius: 12px;
+        padding: 11px 14px;
+        color: #D9EEFF;
+        text-decoration: none;
+      }
+      
+      .btn-contact:hover {
+         background-color: #004680;
+        color: #D9EEFF;
+        transition: all 0.4s ease;
+      }
+      
+      footer {
+        text-align: center;
+        align-items: center;
+        background-color: #004680;
+        color: #d9eeff;
+        padding: 2rem 1rem 0;
+      }
+      
+      footer p {
+        text-align: center;
+        padding-bottom: 1.2rem;
+      }
+      
+      @media (min-width:850px) {
+        header {
+          display: flex;
+          padding: 17px 20px;
+          justify-content:space-between;
+        }
+        
+      .logo {
+          padding: 0 20px;
+        }
+        
+       header ul li {
+          list-style: none;
+          
+        }
+        
+       header .menu {
+          display: flex;
+          gap: 2rem;
+          justify-content: flex-start;
+          margin: 0;
+          padding: 0;
+          align-items: center;
+        }
+        
+      .hero-card {
+          display: flex;
+          justify-content: space-between;
+          align-items: flex-start;
+          align-items:center;  
+          gap: 20px;
+        }
+        
+        #Sobre .card {
+          display: block;
+          text-align: center;
+        }
+          
+      .text {
+            display: flex;
+            flex-direction:column ;
+          }
+        
+      .btns {
+          display: flex;
+          gap: 10px;
+          flex-direction: column;
+        }
+      
+      }
+
+    
+
+  </style>
+  <title>Clínica Despertar</title>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <p>Clínica Despertar</p>
+    </div>
+    <ul class="menu">
+      <li><a href="#Início">Início</a></li>
+      <li><a href="#Sobre">Sobre nós</a></li>
+      <li><a href="#Servicos">Serviços</a></li>
+      <li><a href="#Contato">Contato</a></li>
+    </ul>
+  </header>
+  <section id="Início">
+    <div class="hero-card">
+      <div class="text">
+          <h2>Realçe a sua beleza com os melhores profissionais</h2>
+    <p>Atendimento humanizado, planos personalizados e profissionais certificados. Agende sua avaliação.</p>
+          </div>
+    <div class="btns">
+      <a class="btn-inicio" href="#Contato">Agendar Avaliação</a>
+    <a class="btn-servicos" href="#Servicos">Conhecer Serviços</a>
+    </div>
+      </div>
+        </section>
+        <section id="Sobre">
+          <div class="container">
+            <div class="card">
+              <h2>Sobre a clínica </h2>
+              <p>Nullam euismod nibh id neque porta, ac feugiat urna pharetra. Donec sit amet massa non lorem aliquet dictum.</p>
+            </div>
+          </div>
+        </section>
+        <section id="Servicos">
+          <div class="container">
+            <h3 class="title-services">Serviços </h3>
+            <div class="services" style="margin-top: 12px">
+              <div class="item">
+                <h4>Preenchimento Labial</h4>
+                <p>Nullam euismod nibh id neque porta, ac feugiat urna pharetra. Donec sit amet massa non lorem aliquet dictum.</p>
+              </div>
+                  <div class="item">
+                <h4>massagem completa</h4>
+                <p>Nullam euismod nibh id neque porta, ac feugiat urna pharetra. Donec sit amet massa non lorem aliquet dictum.</p>
+              </div>
+                 <div class="item">
+                    <h4>Maquiagem profissional</h4>
+                    <p>Nullam euismod nibh id neque porta, ac feugiat urna pharetra. Donec sit amet massa non lorem aliquet dictum.</p>
+                  </div>
+                  <div class="item">
+                <h4>hidratação facial</h4>
+                <p>Nullam euismod nibh id neque porta, ac feugiat urna pharetra. Donec sit amet massa non lorem aliquet dictum.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="Contato">
+          <div class="container">
+            <div class="contact">
+              <div class="text-contact">
+            <h2>Ficou interessado?</h2>
+            <p>Entre em contato conosco e marque uma avaliação!</p>
+            </div>
+            <a class="btn-contact" href="https://web.whatsapp.com/mobile/" target="_blank">WhatsApp</a>
+          </div>
+        </section>
+        <footer>
+          <div class="container">
+            <p>@Clínica Despertar - todos os direitos reservados</p>
+          </div>
+        </footer>
+</body>
+</html>
